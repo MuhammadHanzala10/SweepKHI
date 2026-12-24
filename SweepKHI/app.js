@@ -651,6 +651,7 @@ function updateWeatherDisplay(demoEnabled) {
   const card = document.querySelector(".weather-card");
   const warningWasActive = card.classList.contains("is-hot");
   card.classList.toggle("is-hot", hot);
+  document.body.classList.toggle("heat-theme", hot);
   if (hot && !warningWasActive) {
     document.getElementById("weather-message").scrollIntoView({ behavior: "smooth", block: "center" });
   }

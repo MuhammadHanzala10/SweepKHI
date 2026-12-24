@@ -199,3 +199,50 @@ input::file-selector-button { background: var(--green-pale); color: var(--ink); 
 .leaflet-popup-content-wrapper, .leaflet-popup-tip, .leaflet-bar a, .leaflet-tooltip, .leaflet-container .leaflet-control-attribution { background: var(--surface); color: var(--ink); border-color: var(--line); }
 .leaflet-container a { color: var(--green); }
 :focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+
+/* ===== Heat theme ===== */
+body, body * {
+  transition: color .3s ease, background-color .3s ease, border-color .3s ease, box-shadow .3s ease;
+}
+body {
+  transition: color .3s ease, background .3s ease;
+}
+body .button {
+  transition: color .3s ease, background-color .3s ease, border-color .3s ease, transform .15s ease;
+}
+.heat-theme {
+  color-scheme: dark;
+  --green: #ff9d55;
+  --green-dark: #ffc078;
+  --green-pale: #563026;
+  --ink: #fff0df;
+  --muted: #d0b5a4;
+  --line: #5a3934;
+  --surface: #321e1d;
+  --page: #120a09;
+  --amber: #ffc078;
+  --field: #241514;
+  --on-green: #2b140e;
+  --warn-bg: #4a2a1e;
+  --warn-ink: #ffe2c3;
+  background: radial-gradient(900px 500px at 15% 0, #51271d, transparent) var(--page);
+}
+.heat-theme .topbar { background: #211312ed; }
+.heat-theme .report-card { background: #3b2422; }
+.heat-theme .report-card:hover { border-color: #b66339; }
+.heat-theme .button-outline { border-color: #8d5035; }
+.heat-theme .ai-key-panel { background: #291817; border-color: var(--line); }
+.heat-theme .report-description,
+.heat-theme .popup-status { color: #ffe7d2; }
+.heat-theme .report-photo.placeholder { color: #e4c4ae; }
+.heat-theme textarea:focus,
+.heat-theme input[type="file"]:focus,
+.heat-theme .ai-key-panel input:focus,
+.heat-theme .claim-form input:focus {
+  outline-color: #ffad68;
+  border-color: #ffad68;
+}
+.heat-theme .recycling-result { background: #472823; color: #ffe7d2; }
+.heat-theme .status-open { color: #ffc0ae; background: #542722; }
+.heat-theme .status-claimed { color: #ffdb9a; background: #51351e; }
+.heat-theme .status-cleaned { color: #9af0c6; background: #173d33; }
